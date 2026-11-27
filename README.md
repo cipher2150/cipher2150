@@ -32,7 +32,7 @@ struct Profile {
 
 const ME: Profile = Profile {
     name:        "Rajshekhar Prasad Saxena",
-    degree:      "B.Tech CSE (Big Data and Analytics)",
+    degree:      "B.Tech CSE",
     minor:       "Finance",
     university:  "SRM University-AP",
     cgpa:        9.26,
