@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=FF1E3C&center=true&vCenter=true&width=680&height=50&lines=Rajshekhar+Prasad+Saxena;B.Tech+CSE+(Big+Data+%26+Analytics)+%40+SRM+University-AP;Learning+Rust+and+Systems+Engineering;600%2B+LeetCode+problems+solved" alt="Rajshekhar Prasad Saxena" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=FF1E3C&center=true&vCenter=true&width=680&height=50&lines=Rajshekhar+Prasad+Saxena;B.Tech+CSE%40+SRM+University-AP;Learning+Rust+and+Systems+Engineering;600%2B+LeetCode+problems+solved" alt="Rajshekhar Prasad Saxena" />
 </p>
 
 <p align="center">
