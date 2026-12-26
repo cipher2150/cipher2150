@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/rajshekhar2150"><img src="https://img.shields.io/badge/LinkedIn-rajshekhar2150-FF1E3C?style=for-the-badge&labelColor=0A0A0A" /></a>
-  <a href="https://protfolio-dun-pi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-visit-FF1E3C?style=for-the-badge&labelColor=0A0A0A" /></a>
+  <a href="[https://protfolio-dun-pi.vercel.app/](https://rajshekhar-c2gm.vercel.app/)"><img src="https://img.shields.io/badge/Portfolio-visit-FF1E3C?style=for-the-badge&labelColor=0A0A0A" /></a>
   <a href="https://leetcode.com/u/Cipher_2150/"><img src="https://img.shields.io/badge/LeetCode-Cipher__2150-FF1E3C?style=for-the-badge&labelColor=0A0A0A" /></a>
   <a href="mailto:saxena2150@gmail.com"><img src="https://img.shields.io/badge/Email-saxena2150%40gmail.com-FF1E3C?style=for-the-badge&labelColor=0A0A0A" /></a>
 </p>
